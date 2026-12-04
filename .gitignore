@@ -1,0 +1,9 @@
+.venv/
+build/
+dist/
+setup/
+__pycache__/
+*.pyc
+*.log
+# Âm thanh thử và bản ghi âm riêng, không công khai
+Tep thu nghiem/
