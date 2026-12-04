@@ -5,7 +5,7 @@ Chuyển giọng nói trong tệp âm thanh và video thành văn bản, chạy 
 ## ⬇️ Tải về
 
 **[Tải bộ cài cho Windows 10/11 (64-bit), khoảng 1,6 GB](https://github.com/thanhliemcnttedu-cpu/pmchuyenvideoamthanhsangtext/releases/latest/download/AI-Transcribe-Desktop-1.2.0-setup.exe)** · [Xem tất cả phiên bản](https://github.com/thanhliemcnttedu-cpu/pmchuyenvideoamthanhsangtext/releases)
-
+link dự phòng: https://github.com/thanhliemcnttedu-cpu/pmchuyenvideoamthanhsangtext/releases/latest/download/AI-Transcribe-Desktop-1.2.0-setup.exe
 ## Cài đặt
 
 1. Mở tệp `AI-Transcribe-Desktop-1.2.0-setup.exe` vừa tải.
